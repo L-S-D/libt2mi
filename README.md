@@ -76,7 +76,7 @@ The library tracks:
 
 ## Integration
 
-This library is used by [Tvheadend](https://github.com/tvheadend/tvheadend) for T2MI support in the LinuxDVB input module.
+This library is used by [L-S-D/tvheadend](https://github.com/L-S-D/tvheadend) fork for T2MI support in the LinuxDVB input module.
 
 ## License
 
